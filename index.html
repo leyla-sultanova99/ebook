@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leyla Sultanova — Evdə Arıqlama Bələdçisi</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --rose: #e8857a;
+  --rose-light: #f5c4bf;
+  --rose-dark: #c4554a;
+  --cream: #fdf8f5;
+  --warm: #f7efe8;
+  --text: #2d2017;
+  --text-light: #8b6f5e;
+  --green: #7ba68a;
+  --gold: #c9a96e;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.cover {
+  background: linear-gradient(145deg, #2d1a14 0%, #4a2820 40%, #c4554a 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 100vh;
+  padding: 80px 48px;
+  position: relative;
+  overflow: hidden;
+}
+
+.cover::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 20%, rgba(232,133,122,0.3) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 80%, rgba(201,169,110,0.2) 0%, transparent 50%);
+}
+
+.deco-circle {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.cover-tag {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 32px;
+  position: relative;
+}
+
+.cover h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 52px;
+  line-height: 1.1;
+  color: white;
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.cover h1 em {
+  font-style: italic;
+  color: var(--rose-light);
+}
+
+.cover-sub {
+  font-size: 16px;
+  color: rgba(255,255,255,0.6);
+  margin-bottom: 48px;
+  font-weight: 300;
+  position: relative;
+  max-width: 400px;
+  line-height: 1.7;
+}
+
+.cover-divider {
+  width: 60px;
+  height: 1px;
+  background: var(--gold);
+  margin: 0 auto 40px;
+  position: relative;
+}
+
+.cover-intro {
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 16px;
+  padding: 28px 36px;
+  max-width: 460px;
+  position: relative;
+  backdrop-filter: blur(10px);
+}
+
+.cover-intro p {
+  font-size: 14px;
+  color: rgba(255,255,255,0.8);
+  line-height: 1.8;
+  font-style: italic;
+}
+
+.cover-author {
+  margin-top: 44px;
+  font-size: 13px;
+  color: rgba(255,255,255,0.45);
+  letter-spacing: 1px;
+  position: relative;
+}
+
+.cover-author strong {
+  color: var(--gold);
+  font-weight: 500;
+}
+
+.page-break {
+  page-break-after: always;
+  border-top: 1px solid rgba(232,133,122,0.12);
+}
+
+.section-page {
+  background: var(--cream);
+  padding: 72px 56px;
+  position: relative;
+  overflow: hidden;
+}
+
+.section-page::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, var(--rose) 0%, var(--gold) 100%);
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 36px;
+}
+
+.section-num {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--rose) 0%, var(--rose-dark) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  color: white;
+  flex-shrink: 0;
+  box-shadow: 0 4px 16px rgba(196,85,74,0.3);
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  color: var(--text);
+  line-height: 1.2;
+}
+
+.section-title em {
+  color: var(--rose-dark);
+  font-style: italic;
+}
+
+.body-text {
+  font-size: 15px;
+  line-height: 1.9;
+  color: var(--text-light);
+  margin-bottom: 24px;
+}
+
+.body-text strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.insight-box {
+  background: linear-gradient(135deg, rgba(232,133,122,0.08) 0%, rgba(201,169,110,0.06) 100%);
+  border-left: 3px solid var(--rose);
+  border-radius: 0 14px 14px 0;
+  padding: 22px 28px;
+  margin: 28px 0;
+}
+
+.insight-box p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--text);
+  font-style: italic;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin: 28px 0;
+}
+
+.tip-card {
+  background: white;
+  border-radius: 16px;
+  padding: 22px 20px;
+  box-shadow: 0 2px 20px rgba(45,32,23,0.05);
+  border: 1px solid rgba(232,133,122,0.1);
+}
+
+.tip-card .icon {
+  font-size: 28px;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.tip-card h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+.tip-card p {
+  font-size: 13px;
+  color: var(--text-light);
+  line-height: 1.65;
+}
+
+.numbered-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 24px 0;
+}
+
+.numbered-list li {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.list-num {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--rose-light);
+  color: var(--rose-dark);
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.list-content h5 {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.list-content p {
+  font-size: 13px;
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+.meal-section {
+  margin: 24px 0;
+}
+
+.meal-day-title {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--rose-dark);
+  margin-bottom: 14px;
+}
+
+.meal-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+  align-items: stretch;
+}
+
+.meal-time {
+  background: linear-gradient(135deg, var(--rose) 0%, var(--rose-dark) 100%);
+  color: white;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 600;
+  min-width: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  line-height: 1.3;
+}
+
+.meal-content {
+  background: white;
+  border-radius: 10px;
+  padding: 12px 16px;
+  flex: 1;
+  box-shadow: 0 1px 8px rgba(45,32,23,0.04);
+}
+
+.meal-content strong {
+  font-size: 13px;
+  color: var(--text);
+  display: block;
+  margin-bottom: 2px;
+}
+
+.meal-content span {
+  font-size: 12px;
+  color: var(--text-light);
+}
+
+.exercise-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.exercise-item {
+  display: flex;
+  gap: 16px;
+  background: white;
+  border-radius: 14px;
+  padding: 18px 20px;
+  box-shadow: 0 2px 14px rgba(45,32,23,0.05);
+  align-items: center;
+}
+
+.ex-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(123,166,138,0.2) 0%, rgba(123,166,138,0.1) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.ex-info { flex: 1; }
+
+.ex-info h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 3px;
+}
+
+.ex-info p {
+  font-size: 12px;
+  color: var(--text-light);
+  line-height: 1.5;
+}
+
+.ex-badge {
+  background: rgba(123,166,138,0.12);
+  color: var(--green);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 20px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.ornament {
+  text-align: center;
+  color: var(--rose-light);
+  font-size: 18px;
+  letter-spacing: 10px;
+  margin: 36px 0;
+  opacity: 0.5;
+}
+
+.fact-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 28px 0;
+}
+
+.fact-card {
+  background: white;
+  border-radius: 14px;
+  padding: 20px 16px;
+  text-align: center;
+  box-shadow: 0 2px 16px rgba(45,32,23,0.05);
+}
+
+.fact-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  color: var(--rose-dark);
+  display: block;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.fact-label {
+  font-size: 11px;
+  color: var(--text-light);
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+/* CTA */
+.cta-page {
+  background: linear-gradient(145deg, #1e120e 0%, #3d2018 50%, #2d1a14 100%);
+  padding: 80px 56px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-page::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 25% 25%, rgba(232,133,122,0.2) 0%, transparent 55%),
+    radial-gradient(ellipse at 75% 75%, rgba(201,169,110,0.12) 0%, transparent 50%);
+}
+
+.cta-eyebrow {
+  display: inline-block;
+  background: rgba(201,169,110,0.15);
+  border: 1px solid rgba(201,169,110,0.35);
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 8px 22px;
+  border-radius: 30px;
+  margin-bottom: 36px;
+  position: relative;
+}
+
+.cta-page h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  color: white;
+  line-height: 1.25;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.cta-page h2 em {
+  color: var(--rose-light);
+  font-style: italic;
+}
+
+.cta-body {
+  font-size: 15px;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.8;
+  max-width: 420px;
+  margin: 0 auto 40px;
+  position: relative;
+}
+
+.cta-what {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 18px;
+  padding: 32px 36px;
+  max-width: 480px;
+  margin: 0 auto 40px;
+  text-align: left;
+  position: relative;
+}
+
+.cta-what-title {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+.cta-feature {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.cta-feature:last-child { margin-bottom: 0; }
+
+.cta-feature .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--rose);
+  flex-shrink: 0;
+  margin-top: 7px;
+}
+
+.cta-feature p {
+  font-size: 14px;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.6;
+}
+
+.cta-feature p strong {
+  color: white;
+  font-weight: 600;
+}
+
+.cta-price {
+  position: relative;
+  margin-bottom: 32px;
+}
+
+.price-old {
+  font-size: 14px;
+  color: rgba(255,255,255,0.3);
+  text-decoration: line-through;
+  margin-bottom: 8px;
+}
+
+.price-new {
+  font-family: 'Playfair Display', serif;
+  font-size: 54px;
+  color: white;
+  line-height: 1;
+  position: relative;
+}
+
+.price-new sub {
+  font-size: 18px;
+  font-family: 'DM Sans', sans-serif;
+  color: rgba(255,255,255,0.55);
+  font-weight: 300;
+}
+
+.cta-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--rose) 0%, var(--rose-dark) 100%);
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 20px 60px;
+  border-radius: 60px;
+  position: relative;
+  box-shadow: 0 8px 32px rgba(196,85,74,0.4);
+  letter-spacing: 0.3px;
+}
+
+.cta-note {
+  margin-top: 18px;
+  font-size: 12px;
+  color: rgba(255,255,255,0.3);
+  position: relative;
+}
+
+.cta-author-note {
+  margin-top: 48px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  position: relative;
+}
+
+.cta-author-note p {
+  font-size: 13px;
+  color: rgba(255,255,255,0.4);
+  line-height: 1.7;
+  font-style: italic;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.cta-author-note strong {
+  color: var(--gold);
+  font-weight: 500;
+}
+</style>
+</head>
+<body>
+
+<!-- ══ COVER ══ -->
+<div class="cover">
+  <div class="deco-circle" style="width:380px;height:380px;background:white;opacity:0.04;top:-120px;right:-120px;"></div>
+  <div class="deco-circle" style="width:280px;height:280px;background:var(--gold);opacity:0.06;bottom:-80px;left:-80px;"></div>
+
+  <div class="cover-tag">Leyla Sultanova təqdim edir</div>
+
+  <h1>Evdə<br><em>Arıqlama</em><br>Bələdçisi</h1>
+
+  <p class="cover-sub">Azərbaycan qadını üçün — elmi əsaslı, sadə, effektiv üsullar</p>
+
+  <div class="cover-divider"></div>
+
+  <div class="cover-intro">
+    <p>Bu bələdçini oxuyan hər qadın arıqlamanın niyə bu qədər çətin göründüyünü, əslində isə niyə bu qədər sadə olduğunu anlayacaq.</p>
+  </div>
+
+  <div class="cover-author">
+    <strong>Leyla Sultanova</strong> — Qidalanma və Sağlam Həyat Mütəxəssisi
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<!-- ══ SƏHIFƏ 1 — METABOLİZM ══ -->
+<div class="section-page">
+  <div class="deco-circle" style="width:220px;height:220px;background:var(--rose);opacity:0.04;top:-60px;right:-60px;"></div>
+
+  <div class="section-header">
+    <div class="section-num">1</div>
+    <h2 class="section-title">Bədənin necə <em>işləyir?</em></h2>
+  </div>
+
+  <p class="body-text">
+    Arıqlamağı anlamaq üçün əvvəlcə bədənin necə işlədiyini bilmək lazımdır. Çox sadədir: <strong>yediyindən çox enerji xərcləyirsənsə — arıqlayırsan.</strong> Az yediyindən çox enerji xərcləyirsənsə — kök olursan.
+  </p>
+
+  <p class="body-text">
+    Amma problem ondadır ki, çoxumuz bu tarazlığı düzgün qurmağı bilmirik. Ac qalırıq, sonra həddindən artıq yeyirik. İdmana başlayırıq, 3 gün sonra dayanırıq. Bu tsikl sonsuz davam edir.
+  </p>
+
+  <div class="insight-box">
+    <p>Bədənin saatda 60-80 kalori yandırır — oturarkən belə. Yəni sən hər an enerji xərcləyirsən. Məsələ onu artırmaq və gəldiyini azaltmaqdır.</p>
+  </div>
+
+  <div class="fact-strip">
+    <div class="fact-card">
+      <span class="fact-num">500</span>
+      <div class="fact-label">Gündəlik 500 kalori azaltmaq = ayda 2 kq</div>
+    </div>
+    <div class="fact-card">
+      <span class="fact-num">8×</span>
+      <div class="fact-label">Su içmək metabolizmi sürətləndirir</div>
+    </div>
+    <div class="fact-card">
+      <span class="fact-num">7 saat</span>
+      <div class="fact-label">Yuxu arıqlamanı birbaşa təsir edir</div>
+    </div>
+  </div>
+
+  <p class="body-text">
+    Bədənin düşmənin deyil. O sənin üçün işləmək istəyir. Sadəcə düzgün şəraiti yaratmaq lazımdır.
+  </p>
+
+  <div class="ornament">✦ ✦ ✦</div>
+</div>
+
+<div class="page-break"></div>
+
+<!-- ══ SƏHIFƏ 2 — QIDALANMA ══ -->
+<div class="section-page">
+  <div class="deco-circle" style="width:200px;height:200px;background:var(--gold);opacity:0.04;bottom:-60px;left:-60px;"></div>
+
+  <div class="section-header">
+    <div class="section-num">2</div>
+    <h2 class="section-title">Nə yesən <em>arıqlayarsan?</em></h2>
+  </div>
+
+  <p class="body-text">
+    Ən böyük yanlışlıq arıqlamaq üçün ac qalmaq lazım olduğunu düşünməkdir. <strong>Əksinə — düzgün yemək arıqladır, ac qalmaq isə metabolizmi yavaşladır.</strong>
+  </p>
+
+  <p class="body-text">
+    Azərbaycan qadını üçün müjdə: plov, dolma, şorba — bunları yeməyə davam edə bilərsən. Sadəcə miqdar və vaxt önəmlidir.
+  </p>
+
+  <div class="meal-section">
+    <div class="meal-day-title">Nümunə gün menyusu</div>
+
+    <div class="meal-row">
+      <div class="meal-time">Səhər<br>07:00</div>
+      <div class="meal-content">
+        <strong>Yumurta + Tam taxıl çörək</strong>
+        <span>2 yumurta, 1 dilim çörək, şəkərsiz çay — protein ilə başla</span>
+      </div>
+    </div>
+
+    <div class="meal-row">
+      <div class="meal-time">Ara<br>10:30</div>
+      <div class="meal-content">
+        <strong>Meyvə + Qatıq</strong>
+        <span>1 alma, 100 q az yağlı qatıq — şəkərin düşməsin</span>
+      </div>
+    </div>
+
+    <div class="meal-row">
+      <div class="meal-time">Nahar<br>13:00</div>
+      <div class="meal-content">
+        <strong>Şorba + Salat + Az pors</strong>
+        <span>Ev şorbası, tərəvəz salatı — doysun amma az olsun</span>
+      </div>
+    </div>
+
+    <div class="meal-row">
+      <div class="meal-time">Ara<br>16:00</div>
+      <div class="meal-content">
+        <strong>Qoz + Su</strong>
+        <span>Bir ovuc qoz, 2 stəkan su — enerjini saxla</span>
+      </div>
+    </div>
+
+    <div class="meal-row">
+      <div class="meal-time">Axşam<br>19:00</div>
+      <div class="meal-content">
+        <strong>Yüngül axşam yeməyi</strong>
+        <span>Qaynadılmış toyuq və ya balıq, buxarlanmış tərəvəz</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="insight-box">
+    <p>Axşam saat 20:00-dan sonra yemə. Bu bir qayda kimi qəbul et. Su isə hər vaxt — gündə minimum 2 litr. Bu ikisi tək başına böyük fərq yaradır.</p>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<!-- ══ SƏHIFƏ 3 — İDMAN ══ -->
+<div class="section-page">
+  <div class="section-header">
+    <div class="section-num">3</div>
+    <h2 class="section-title">Evdə 15 dəqiqə — <em>kifayətdir</em></h2>
+  </div>
+
+  <p class="body-text">
+    İdman zalına pul vermək, xüsusi geyim almaq — bunların heç biri lazım deyil. Elmi tədqiqatlar sübut edir ki, <strong>gündəlik 15-20 dəqiqə düzgün hərəkət saatlarla pis idmandan daha effektivdir.</strong>
+  </p>
+
+  <p class="body-text">
+    Aşağıdakı 5 hərəkət bütün bədəni işlədir, evdə edilir, avadanlıq tələb etmir:
+  </p>
+
+  <div class="exercise-list">
+    <div class="exercise-item">
+      <div class="ex-icon">🏋️</div>
+      <div class="ex-info">
+        <h4>Squat</h4>
+        <p>Ayaqları çiyin genişliyində aç, yavaş otur, düz qalx. Bud, kalça, bel işlənir.</p>
+      </div>
+      <div class="ex-badge">3 × 15</div>
+    </div>
+
+    <div class="exercise-item">
+      <div class="ex-icon">🤸</div>
+      <div class="ex-info">
+        <h4>Glute Bridge</h4>
+        <p>Uzanıb çanağı qaldır, 2 saniyə tut. Kalça və bel üçün ən effektiv hərəkət.</p>
+      </div>
+      <div class="ex-badge">3 × 20</div>
+    </div>
+
+    <div class="exercise-item">
+      <div class="ex-icon">💪</div>
+      <div class="ex-info">
+        <h4>Plank</h4>
+        <p>Dirsəklər üstündə düz mövqe. Bədən başdan topuğa düz xəttdə. Bütün bətnaltı işlənir.</p>
+      </div>
+      <div class="ex-badge">3 × 30 sn</div>
+    </div>
+
+    <div class="exercise-item">
+      <div class="ex-icon">🏃</div>
+      <div class="ex-info">
+        <h4>Yüksək Diz Qaçışı</h4>
+        <p>Yerində qaç, dizlərini bel hündürlüyünə qaldır. Ürək-damar sistemi üçün ən yaxşısı.</p>
+      </div>
+      <div class="ex-badge">3 × 45 sn</div>
+    </div>
+
+    <div class="exercise-item">
+      <div class="ex-icon">⭐</div>
+      <div class="ex-info">
+        <h4>Jumping Jack</h4>
+        <p>Əlləri yuxarı qaldırarkən ayaqları aç. Tam bədən istiləşməsi üçün mükəmməl.</p>
+      </div>
+      <div class="ex-badge">3 × 30</div>
+    </div>
+  </div>
+
+  <div class="insight-box">
+    <p>Səhər yeməyindən əvvəl bu 5 hərəkəti et. Aclıq vəziyyətdə idman edəndə bədən birbaşa yağ yandırmağa başlayır — effekt iki qat artır.</p>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<!-- ══ SƏHIFƏ 4 — ÜSULLAR ══ -->
+<div class="section-page">
+  <div class="section-header">
+    <div class="section-num">4</div>
+    <h2 class="section-title">Arıqlamanın <em>sirrləri</em></h2>
+  </div>
+
+  <p class="body-text">
+    İdman və qidalanmadan başqa arıqlamaya birbaşa təsir edən bir çox faktor var. Bunları bilmək prosesi sürətləndirir:
+  </p>
+
+  <ul class="numbered-list">
+    <li>
+      <div class="list-num">1</div>
+      <div class="list-content">
+        <h5>Su — ən ucuz arıqlama vasitəsi</h5>
+        <p>Gündə 2-3 litr su içmək metabolizmi 30% sürətləndirir. Yeməkdən 30 dəqiqə əvvəl 1 stəkan su iç — daha az yeyəcəksən.</p>
+      </div>
+    </li>
+    <li>
+      <div class="list-num">2</div>
+      <div class="list-content">
+        <h5>Yuxu — pulsuz yağ yandırma</h5>
+        <p>Gecə 7-8 saat yatmaq böyümə hormonu ifraz edir. Bu hormon yuxuda yağ yandırır. Az yatmaq isə ac qalmaqdan daha çox kilo aldırır.</p>
+      </div>
+    </li>
+    <li>
+      <div class="list-num">3</div>
+      <div class="list-content">
+        <h5>Stres — gizli düşmən</h5>
+        <p>Stres kortizol hormonu ifraz edir. Kortizol qarın bölgəsində yağ toplar. Gündə 10 dəqiqə dərin nəfəs almaq kortizolu azaldır.</p>
+      </div>
+    </li>
+    <li>
+      <div class="list-num">4</div>
+      <div class="list-content">
+        <h5>Yavaş yemək — asan çözüm</h5>
+        <p>Beyin doyma siqnalını 20 dəqiqədə alır. Sürətli yeyəndə artıq yemiş olursan. Hər loğmanu 20 dəfə çeynə — bu tək başına fərq yaradır.</p>
+      </div>
+    </li>
+    <li>
+      <div class="list-num">5</div>
+      <div class="list-content">
+        <h5>Ardıcıllıq — ən vacib qaydа</h5>
+        <p>Mükəmməl olma — davamlı ol. Həftədə 5 gün orta idman, həftədə 7 gün mükəmməl idmandan daha effektivdir.</p>
+      </div>
+    </li>
+  </ul>
+<div class="tips-grid">
+    <div class="tip-card">
+      <span class="icon">🌅</span>
+      <h4>Səhər ritualı qur</h4>
+      <p>Hər gün eyni saatda durub eyni şeyi et. Vərdiş yaranır, iradə lazım olmur.</p>
+    </div>
+    <div class="tip-card">
+      <span class="icon">📱</span>
+      <h4>Axşam ekranı bağla</h4>
+      <p>Yatmadan 1 saat əvvəl telefonu bağlamaq yuxu keyfiyyətini 40% artırır.</p>
+    </div>
+    <div class="tip-card">
+      <span class="icon">🧘</span>
+      <h4>Özünə nəzakətli ol</h4>
+      <p>Bir gün planı pozulsa özünü cəzalandırma. Sabah yenidən başla.</p>
+    </div>
+    <div class="tip-card">
+      <span class="icon">📏</span>
+      <h4>Tərəziyə az bax</h4>
+      <p>Həftədə bir dəfə kifayətdir. Gündəlik baxmaq motivasiyanı məhv edir.</p>
+    </div>
+  </div>
+
+  <div class="ornament">✦ ✦ ✦</div>
+</div>
+
+<div class="page-break"></div>
+
+<!-- ══ CTA ══ -->
+<div class="cta-page">
+  <div class="deco-circle" style="width:450px;height:450px;background:white;opacity:0.03;top:-180px;right:-180px;"></div>
+  <div class="deco-circle" style="width:320px;height:320px;background:var(--gold);opacity:0.04;bottom:-120px;left:-120px;"></div>
+
+  <div class="cta-eyebrow">Növbəti addım</div>
+
+  <h2>Daha <em>dərindən</em><br>öyrənmək istəyirsənsə</h2>
+
+  <p class="cta-body">
+    Bu bələdçidə əsas prinsipləri paylaşdım. Amma hər qadının bədəni fərqlidir. Gündəlik plan, konkret menyu, addım-addım idman proqramı — bunlar üçün daha ətraflı bələdçi lazımdır.
+  </p>
+
+  <div class="cta-what">
+    <div class="cta-what-title">30 günlük tam proqramda nə var</div>
+
+    <div class="cta-feature">
+      <div class="dot"></div>
+      <p><strong>30 günlük Proqram</strong> — 30 Günə Qaranti 10 kilo arıqla</p>
+    </div>
+    <div class="cta-feature">
+      <div class="dot"></div>
+      <p><strong>Gündəlik idman planı</strong> — evdə idman et, ləvazimat lazım deyil, hər günün hərəkətləri, təkrar sayları, dincəlmə vaxtları göstərilir (Gündə sadəcə 15 dəqiqə idman)</p>
+    </div>
+    <div class="cta-feature">
+      <div class="dot"></div>
+      <p><strong>Hər Gün Yeməli Olduğun Qidalar</strong> — Ac qalmadan arıqla</p>
+    </div>
+    <div class="cta-feature">
+      <div class="dot"></div>
+      <p><strong>Hər şey Çox Asan</strong> — Proqramdakı hər şey, idmanlar, qidalar, yeməklər, etməli olduqların çox asan olduğu üçün heç bir əziyyət çəkməyəcəksən</p>
+    </div>
+<div class="cta-feature">
+      <div class="dot"></div>
+      <p><strong>Videolu İzah</strong> — İdmanlar real insanlar tərəfindən videolu izahlarla göstərilir</p>
+</div>
+
+  <div class="cta-price">
+    <div class="price-old">40 AZN əvəzinə</div>
+    <div class="price-new">9.99 <sub>AZN</sub></div>
+  </div>
+
+  <a href="https://leyla-sultanova99.github.io/ariqla.az/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnSmfZ8tulrc0hy-NVnTG7DBMJe0cx35VWP2SJlB9tk-HA2CrohQZakAv0bPY_aem_YrIPHejT2EFqbWfJkuUcKg" class="cta-btn">
+    Tam Proqramı Gör →
+  </a>
+
+  <p class="cta-note">1 dəfə al — ömürlük sənin · Dərhal çatdırılır</p>
+
+  <div class="cta-author-note">
+    <p>Bu bələdçini sənə pulsuz verdim — çünkü hər Azərbaycan qadını düzgün məlumata haqqı ilə layiqdir. Tam proqram isə daha dərinə getmək istəyənlər üçündür.</p>
+    <br>
+    <p><strong>— Leyla Sultanova</strong></p>
+  </div>
+</div>
+
+</body>
+</html>
